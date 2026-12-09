@@ -41,7 +41,7 @@
     "linkinator": "^8.1.0",
     "pa11y-ci": "^4.1.1",
     "prettier": "^3.9.10",
-    "serve": "^14.2.6"
+    "serve": "^14.2.8"
   },
   "allowScripts": {
     "puppeteer@24.43.1": true
